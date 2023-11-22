@@ -16,4 +16,11 @@
 - **Test Cases and Suites:**
   - The project employs test cases for grading attributes (`AttributeTestCase`) and methods (`MethodTestCase`). These cases evaluate Java files against specifications, producing attribute and method evaluations.
 
+
+* The attrTestcase method conducts attribute testing by analyzing each item in the SpecificationComponents within the specs and javaFiles. If a class name from javaFiles matches one in specs, the method then examines all attributes in the corresponding Java file. For every attribute encountered, the method creates a new AttributeEval object, removes any spaces, and disregards "private," "public," or "static" modifiers. The newly created object is then added to the attributeEvals list, and the totalScore is incremented. Even without an attribute, an AttributeEval object is generated without affecting the score.
+
+
+* The methodTestCase method is responsible for executing method test cases. It iterates through each SpecificationComponents item in both specs and javaFiles. If a class name in javaFiles includes a class name present in specs, the method proceeds to iterate over all the methods within the corresponding Java file. Upon identifying the existence of a method (after space removal), it generates a new MethodEval object with the method, includes it in methodEvals, and increases the totalScore. In the event that the method is not found, the method still generates a new MethodEval object without affecting the score.
+
+
 - **Demo Video Link:**
