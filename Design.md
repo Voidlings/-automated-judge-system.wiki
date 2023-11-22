@@ -1,5 +1,7 @@
 # Design
 
+# Class Diagram
+
 # Design Patterns used:
 
 
