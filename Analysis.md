@@ -23,7 +23,7 @@
 
 # Actor: Lecturer or Teaching Assistant
 
-* # Precondition:
+## Precondition:
 
 * The Automated Grading System is installed and configured.
 * A PDF version of the assignment rubric is available.
@@ -31,7 +31,7 @@
 available.
 *The user has permission to create directories in the working directory.
 
-* #  Flow of Events:
+##  Flow of Events:
 
 * The user selects the PDF assignment rubric file and the directory of student assignment submissions.
   
@@ -43,17 +43,17 @@ available.
   
 *The system saves the generated reports to a designated directory.
 
- # Postcondition:
+## Postcondition:
 
 Detailed PDF reports with feedback and scores are generated for each student assignment submission.
 The lecturer or teaching assistant can review the reports and provide additional feedback to students as needed.
 
- # Alternate Flows:
+## Alternate Flows:
 
 *If the PDF assignment rubric file is not found, the system throws an error.
 (I need to go through the code further to get more)
 
- # Target Students:
+## Target Students:
 
 The target audience is students in Java programming courses that make zipped assignment submissions that adhere to the assesment rubric. 
 
