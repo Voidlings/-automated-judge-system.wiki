@@ -8,13 +8,13 @@
     5. Obtain a valid license key for the Spire.PDF library.
     6. Configure the project by updating the license key in the code.
     7. Refer to the ZIPFile requirements below before proceeding.
-    7. * If you are using a downloaded IDE:
+    8. * If you are using a downloaded IDE:
            * Ensure the workspace has access to your File System
            * On the `App` class replace the  value in the `directoryPath` variable with the path to your ZIP file located on your device.
        * If you are using an online platform such as Github Codespaces:
            * Upload the ZIP file to the same directory as the `App.java` file.
            * On the `App` class replace the  value in the `directoryPath` variable with the name of your ZIP file `eg. StudentSubmissions.zip`.
-    8. Run the `App` class with the main method.
+    9. Run the `App` class with the main method.
 
 - **Setup Requirements:**
   - The setup requires JDK, an IDE, the Spire.PDF library, and a valid license key. Additional instructions may be found in the project documentation.
@@ -22,10 +22,10 @@
 - **ZIP File Requirements:**
   - The system accepts the following hierarchy for the zip File:  
   ![Zip Hierarchy](https://i.imgur.com/DOmfKqy.png)  
-  - Note: The each submission folder should include java files and the rubric in PDF format for accurate evaluation.
+  - Note: **Each** submission folder on the zip file should include java files and the rubric in **PDF** format for accurate evaluation.
 
 
-### Testing and Evaluation
+# Testing and Evaluation
 - **Test Cases and Suites:**
   - The project employs test cases for grading attributes (`AttributeTestCase`) and methods (`MethodTestCase`). These cases evaluate Java files against specifications, producing attribute and method evaluations.
 
