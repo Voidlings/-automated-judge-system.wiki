@@ -13,7 +13,7 @@
            * On the `App` class replace the  value in the `directoryPath` variable with the path to your ZIP file located on your device.
        * If you are using an online platform such as Github Codespaces:
            * Upload the ZIP file to the same directory as the `App.java` file.
-           * On the `App` class replace the  value in the `directoryPath` variable with the path to your ZIP file located on your device.
+           * On the `App` class replace the  value in the `directoryPath` variable with the name of your ZIP file `eg. StudentSubmissions.zip`.
     8. Run the `App` class with the main method.
 
 - **Setup Requirements:**
