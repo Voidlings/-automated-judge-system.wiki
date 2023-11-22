@@ -9,7 +9,10 @@
  * Purpose: The composite design pattern was used in the FileHandling phase of the system. It comprises of the classes Folder, JavaFile, FileComponent. The FileComponent interface works as the "Component" in the design pattern and contains four abstract methods, getname, setName, isFolder, and getPath. The Folder and JavaFile classes both implemented the FileComponent interface, with JavaFile as the leaf, and Folder as the Composite in the pattern as it may contain other Folders (subfolder) or JavaFiles. This Design Pattern was implemented in an attempt to compose objects of similar nature into a hierarchal system and then use them as though they were individual/ ungrouped components.
   
 ## Strategy Design Pattern:
- * Purpose: The Strategy Design Pattern was used to give the system options in relation to file conversion. The two strategies for conversion would be the implementation of the two concrete strategy classes JavatoText and PDFtoTexT, both these classes implement the FileConverter interface. The implementation of this code can be seen in the JavaHandler class and the SpecificationHandler class.
+ * Purpose: The Strategy Design Pattern was used to give the system options in relation to file conversion for Specification Handling phase. The two strategies for conversion would be the implementation of the two concrete strategy classes JavatoText and PDFtoTexT, both these classes implement the FileConverter interface. The implementation of this code can be seen in the JavaHandler class and the SpecificationHandler class.
+
+## Template Design Pattern:
+ * Purpose: The Template Design Pattern was used for the test cases. It involves the TestCase interface and two concrete classes that implement it; the AttributeTestCase and MethodTestCase classes. The pattern allows for a common structure to be defined for the tests as seen in the TestCase interface with two methods performTests and getTotalScore. Each concrete class implements these methods in their own way for the methods and attributes ensuring a consistent testing behavior in the system. This pattern enhances code reusability and maintainability across the various Test Cases.
 
 
 ## Conformance to SOLID:
@@ -19,7 +22,8 @@
 
 
  * # Open/Closed Principle:
- In the applications implementation Open/ Closed principle was used in multiple instance in an attempt to design Classes and Methods to facilitate new functionality without editing existing source code. This was done through the use of interfaces that allow the implemented concrete classes to facility modified functionality. seen in the
+ In the applications implementation Open/ Closed principle was used in multiple instance in an attempt to design Classes and Methods to facilitate new functionality without editing existing source code. This was done through the use of interfaces that allow the implemented concrete classes to facilitate modified functionality. For instance, this is seen with the ZIPFileHandler class and FileHandler interface. The ZIPFileHandler implements this interface to work with .zip files and the presence of the FileHandler interface allows for future extensions where the system may be extended to work with files other than ZIPs.
+
  * # Liskov Substitution Principle:
 All SubTypes are replaceable by the their base classes. For Example Specification Components can make reference to all of the functionalities of its subtype specification class.
 
@@ -27,5 +31,5 @@ All SubTypes are replaceable by the their base classes. For Example Specificatio
  * # Interface Segregation Principle:
  Class within the application a not forced to implement interfaces in which is not 100% necessary for the functionality of the concrete class.
  * # Dependency Inversion Principle:
- Concrete Classes that implement a high level module (Abstract Classes, Interfaces, etc) are not directly instantiated with there static and dynamic types being that of the low level class. Polymorphism is used throughout the application where the static type is that of the high level module and the dynamic type is that of the low level module for all possible instances of Instantions and object references. 
+ Concrete Classes that implement a high level module (Abstract Classes, Interfaces, etc) are not directly instantiated with there static and dynamic types being that of the low level class. Polymorphism is used throughout the application where the static type is that of the high level module and the dynamic type is that of the low level module for all possible instances of Instantations and object references. 
 
