@@ -1,8 +1,7 @@
 # Design
 
 # Class Diagram
-
-***
+![OPP Class Diagram](https://imgur.com/a/qHHyVHN)
 
 # Design Patterns used:
 
