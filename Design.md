@@ -6,10 +6,10 @@
 
 
  ## Composite Design Pattern
- * Purpose: The composite design pattern was used to treat the Folder and JavaFile classes uniformly. They both implemented the FileComponent interface, this interface contains four abstract methods, getname, setName, isFolder, and getPath. This Design Pattern was implemented in a attempt to compose objects of similar nature into a hierachal system and then use them as though they were indiviual/ ungrouped components.
+ * Purpose: The composite design pattern was used in the FileHandling phase of the system. It comprises of the classes Folder, JavaFile, FileComponent. The FileComponent interface works as the "Component" in the design pattern and contains four abstract methods, getname, setName, isFolder, and getPath. The Folder and JavaFile classes both implemented the FileComponent interface, with JavaFile as the leaf, and Folder as the Composite in the pattern as it may contain other Folders (subfolder) or JavaFiles. This Design Pattern was implemented in an attempt to compose objects of similar nature into a hierarchal system and then use them as though they were individual/ ungrouped components.
   
 ## Strategy Design Pattern:
- * Purpose: The Strategy Design Pattern was used to give the system options in relation to file conversion.The two strategies for conversion would be the implementation of the two concrete strategy classes JavatoText and PDFtoTexT, both these classes implement the FileConverter interface. The implementation of this code can be seen in the JavaHandler class and the SpecificationHandler class.
+ * Purpose: The Strategy Design Pattern was used to give the system options in relation to file conversion. The two strategies for conversion would be the implementation of the two concrete strategy classes JavatoText and PDFtoTexT, both these classes implement the FileConverter interface. The implementation of this code can be seen in the JavaHandler class and the SpecificationHandler class.
 
 
 ## Conformance to SOLID:
