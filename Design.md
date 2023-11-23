@@ -1,6 +1,7 @@
 # Design
 
 # Class Diagram
+Link: [Class Diagram Image for Visibility](https://i.imgur.com/cim0K1X.jpeg)
 ![OPP Class Diagram](https://i.imgur.com/cim0K1X.jpeg)
 
 # Design Patterns used:
